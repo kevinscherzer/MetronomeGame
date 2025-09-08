@@ -1,0 +1,16 @@
+[gd_scene load_steps=4 format=3 uid="uid://dnocy0exvurst"]
+
+[ext_resource type="Texture2D" uid="uid://dwxxqf2ibgcf" path="res://icon.svg" id="1_mkyue"]
+[ext_resource type="Script" uid="uid://dtbnn8wuygon" path="res://scripts/components/hitbox_component.gd" id="2_fpxyv"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_sugp2"]
+size = Vector2(132, 132)
+
+[node name="TestEnemy" type="Sprite2D"]
+texture = ExtResource("1_mkyue")
+
+[node name="HitBoxComponent" type="Area2D" parent="."]
+script = ExtResource("2_fpxyv")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HitBoxComponent"]
+shape = SubResource("RectangleShape2D_sugp2")

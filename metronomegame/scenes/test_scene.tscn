@@ -1,0 +1,11 @@
+[gd_scene load_steps=3 format=3 uid="uid://dffx2hs1vdx2q"]
+
+[ext_resource type="PackedScene" uid="uid://c6al2btloohgx" path="res://scenes/player0.tscn" id="1_mncer"]
+[ext_resource type="PackedScene" uid="uid://dnocy0exvurst" path="res://scenes/test_enemy.tscn" id="2_j8ivh"]
+
+[node name="TestScene" type="Node2D"]
+
+[node name="Player" parent="." instance=ExtResource("1_mncer")]
+
+[node name="TestEnemy" parent="." instance=ExtResource("2_j8ivh")]
+position = Vector2(898, 205)

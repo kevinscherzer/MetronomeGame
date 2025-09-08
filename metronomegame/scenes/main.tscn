@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3 uid="uid://d4jhyeyjlv2c6"]
+
+[ext_resource type="Script" uid="uid://d4bbgm4disbvk" path="res://scripts/main.gd" id="1_jyhfs"]
+[ext_resource type="PackedScene" uid="uid://b0lo8t85n4b8f" path="res://scenes/ui/main_menu/main_menu.tscn" id="5_tbgi4"]
+
+[node name="Main" type="Node"]
+process_mode = 3
+script = ExtResource("1_jyhfs")
+
+[node name="MainMenu" parent="." instance=ExtResource("5_tbgi4")]
